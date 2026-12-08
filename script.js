@@ -70,9 +70,30 @@ document.addEventListener('DOMContentLoaded', () => {
                 premium_step1_option2_desc: "If you already have an Exness account, you must change your partner to join us. Click the button for instructions.",
                 premium_step1_option2_btn: "Change Partner",
                 premium_step2_title: "Confirm Your Account",
-                premium_step2_desc: "After creating or changing your account, contact us via Telegram with your account number to verify. You will be added to the premium group upon successful verification.",
+                premium_step2_desc: "After creating your Exness account or changing your partner, fill out and submit the form beside this. Once submitted, your details will be sent to WhatsApp and the Telegram channel join link will unlock.",
                 premium_step2_btn: "Contact Us on Telegram",
-                premium_benefits_title: "What You Get in the Premium Group"
+                premium_benefits_title: "What You Get in the Premium Group",
+                join_form_title: "Join Our Telegram Channel",
+                join_form_subtitle: "Submit your details below to unlock instant access to our Telegram group/channel.",
+                join_rule_1: "Enter the exact email address used to create your Exness account.",
+                join_rule_2: "Enter an active phone number that stays turned on at all times.",
+                join_email_label: "Exness Email Address",
+                join_email_placeholder: "Enter your Exness email (e.g. name@gmail.com)",
+                join_phone_label: "Active Phone Number",
+                join_phone_placeholder: "Enter an always-active number (e.g. 01XXXXXXXXX)",
+                join_form_submit_btn: "Submit & Join Telegram",
+                join_whatsapp_note: "Upon submission, your email and phone number will be sent as a WhatsApp message and the Telegram link will unlock.",
+                join_success_title: "Submitted! Telegram Channel Unlocked",
+                join_summary_email: "Exness Email:",
+                join_summary_phone: "Active Phone:",
+                join_telegram_now_btn: "Join Telegram Channel Now",
+                whatsapp_resend_btn: "Send Message on WhatsApp",
+                join_edit_btn: "Edit Details",
+                join_locked_hint: "Submit the form beside this to unlock the Telegram link",
+                join_err_email_required: "Please enter your Exness email address.",
+                join_err_email_invalid: "Please enter a valid email address.",
+                join_err_phone_required: "Please enter your active phone number.",
+                join_err_phone_invalid: "Please enter a valid phone number (10-15 digits)."
             },
             bn: {
                 logo_text: "SniperTrader",
@@ -141,9 +162,30 @@ document.addEventListener('DOMContentLoaded', () => {
                 premium_step1_option2_desc: "আপনার যদি ইতিমধ্যে একটি Exness অ্যাকাউন্ট থাকে, তাহলে আমাদের সাথে যোগ দিতে আপনাকে অবশ্যই আপনার পার্টনার পরিবর্তন করতে হবে। নির্দেশাবলীর জন্য নিচের বাটনে ক্লিক করুন।",
                 premium_step1_option2_btn: "পার্টনার পরিবর্তন করুন",
                 premium_step2_title: "ধাপ ২: আপনার অ্যাকাউন্ট নিশ্চিত করুন",
-                premium_step2_desc: "আপনার অ্যাকাউন্ট তৈরি বা পরিবর্তন করার পরে, যাচাইকরণের জন্য আপনার অ্যাকাউন্ট নম্বর সহ Telegram-এ আমাদের সাথে যোগাযোগ করুন। সফল যাচাইয়ের পরেই আপনাকে প্রিমিয়াম গ্রুপে যুক্ত করা হবে।",
+                premium_step2_desc: "আপনার Exness অ্যাকাউন্ট তৈরি বা পার্টনার পরিবর্তন করার পর পাশের ফর্মটি পূরণ করে সাবমিট করুন। সাবমিট করার সাথে সাথে আপনার তথ্য WhatsApp-এ চলে যাবে এবং টেলিগ্রাম চ্যানেলে যুক্ত হওয়ার লিংক আনলক হবে।",
                 premium_step2_btn: "Telegram-এ যোগাযোগ করুন",
                 premium_benefits_title: "প্রিমিয়াম গ্রুপে যা যা পাচ্ছেন",
+                join_form_title: "টেলিগ্রাম চ্যানেলে যুক্ত হোন",
+                join_form_subtitle: "সঠিক তথ্য সাবমিট করার পরই আমাদের টেলিগ্রাম গ্রুপ/চ্যানেলে যুক্ত হতে পারবেন।",
+                join_rule_1: "যেই ইমেইল অ্যাকাউন্ট দিয়ে Exness অ্যাকাউন্ট খোলা হয়েছে সেই ইমেইলটি দিন।",
+                join_rule_2: "যে ফোন নাম্বারটি সবসময় অন (সক্রিয়) থাকে সেই নাম্বারটি দিন।",
+                join_email_label: "এক্সনেস ইমেইল অ্যাড্রেস",
+                join_email_placeholder: "আপনার Exness ইমেইল লিখুন (যেমন: name@gmail.com)",
+                join_phone_label: "সক্রিয় ফোন নাম্বার",
+                join_phone_placeholder: "সবসময় অন থাকে এমন নাম্বার দিন (যেমন: 01XXXXXXXXX)",
+                join_form_submit_btn: "সাবমিট করুন ও টেলিগ্রামে যুক্ত হোন",
+                join_whatsapp_note: "সাবমিট করলে আপনার ইমেইল ও ফোন নাম্বার WhatsApp মেসেজে অটোমেটিক চলে যাবে এবং টেলিগ্রাম লিংক আনলক হবে।",
+                join_success_title: "তথ্য সাবমিট হয়েছে! টেলিগ্রাম চ্যানেল আনলক করা হয়েছে",
+                join_summary_email: "Exness ইমেইল:",
+                join_summary_phone: "ফোন নাম্বার:",
+                join_telegram_now_btn: "টেলিগ্রাম চ্যানেলে যুক্ত হোন",
+                whatsapp_resend_btn: "WhatsApp-এ মেসেজ পাঠান",
+                join_edit_btn: "তথ্য পরিবর্তন করুন",
+                join_locked_hint: "পাশের ফর্মটি সাবমিট করলে টেলিগ্রাম লিংক আনলক হবে",
+                join_err_email_required: "আপনার Exness ইমেইল অ্যাড্রেসটি লিখুন।",
+                join_err_email_invalid: "সঠিক ইমেইল অ্যাড্রেস লিখুন।",
+                join_err_phone_required: "আপনার সক্রিয় ফোন নাম্বারটি লিখুন।",
+                join_err_phone_invalid: "সঠিক ফোন নাম্বার লিখুন (কমপক্ষে ১০ ডিজিট)।"
             }
         },
         content: {
@@ -314,6 +356,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
         });
+
+        document.querySelectorAll('[data-placeholder-key]').forEach(el => {
+            const key = el.getAttribute('data-placeholder-key');
+            if (dataStore.translations[lang]?.[key]) {
+                el.setAttribute('placeholder', dataStore.translations[lang][key]);
+            }
+        });
         
         populateAllDynamicContent();
         startSubtitleRotation();
@@ -407,11 +456,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const populateResources = () => {
         if (!dom.resourcesList) return;
         const data = dataStore.content.resources[currentLang] || [];
-        dom.resourcesList.innerHTML = data.map(item => `
-            <a href="${item.link}" class="resource-item animate-on-scroll" target="${item.link.startsWith('http') ? '_blank' : '_self'}">
+        dom.resourcesList.innerHTML = data.map(item => {
+            const isTelegram = item.link.includes('t.me/');
+            return `
+            <a href="${item.link}" class="resource-item animate-on-scroll" ${isTelegram ? 'data-requires-join="true"' : ''} target="${item.link.startsWith('http') ? '_blank' : '_self'}" rel="${item.link.startsWith('http') ? 'noopener noreferrer' : ''}">
                 <div class="resource-icon"><i class="${item.icon}"></i></div>
                 <div class="resource-content"><h3>${item.title}</h3></div>
-            </a>`).join('');
+            </a>`;
+        }).join('');
     };
 
     const populateRiskWarnings = () => {
@@ -503,10 +555,198 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // --- TELEGRAM JOIN & WHATSAPP SUBMISSION ---
+    const WHATSAPP_TARGET_NUMBER = '8801638366648';
+    const JOIN_STORAGE_KEY = 'sniperTraderJoinSubmission';
+    const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+    const getStoredSubmission = () => {
+        try {
+            const raw = localStorage.getItem(JOIN_STORAGE_KEY);
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed.email === 'string' && typeof parsed.phone === 'string') {
+                return parsed;
+            }
+        } catch {
+            return null;
+        }
+        return null;
+    };
+
+    const buildWhatsAppUrl = (email, phone) => {
+        const message = [
+            'SniperTrader - নতুন টেলিগ্রাম জয়েন রিকোয়েস্ট',
+            `Exness Email: ${email.trim()}`,
+            `Active Phone: ${phone.trim()}`
+        ].join('\n');
+        return `https://wa.me/${WHATSAPP_TARGET_NUMBER}?text=${encodeURIComponent(message)}`;
+    };
+
+    const validateJoinInputs = (emailVal, phoneVal) => {
+        const email = emailVal.trim();
+        const phone = phoneVal.trim();
+        const errors = {};
+
+        if (!email) {
+            errors.email = 'required';
+        } else if (!EMAIL_PATTERN.test(email)) {
+            errors.email = 'invalid';
+        }
+
+        const digitsOnly = phone.replace(/[^\d]/g, '');
+        if (!phone) {
+            errors.phone = 'required';
+        } else if (digitsOnly.length < 10 || digitsOnly.length > 15) {
+            errors.phone = 'invalid';
+        }
+
+        return {
+            valid: Object.keys(errors).length === 0,
+            errors,
+            normalized: { email, phone }
+        };
+    };
+
+    const syncJoinWidgets = (submission) => {
+        const isUnlocked = Boolean(submission);
+        const whatsappUrl = submission ? buildWhatsAppUrl(submission.email, submission.phone) : '#';
+
+        document.querySelectorAll('[data-join-widget]').forEach(widget => {
+            const form = widget.querySelector('.telegram-join-form');
+            const successPanel = widget.querySelector('.join-success-panel');
+            const summaryEmail = widget.querySelector('[data-summary-email]');
+            const summaryPhone = widget.querySelector('[data-summary-phone]');
+            const waLink = widget.querySelector('[data-whatsapp-link]');
+
+            if (isUnlocked && submission) {
+                if (form) form.hidden = true;
+                if (successPanel) successPanel.hidden = false;
+                if (summaryEmail) summaryEmail.textContent = submission.email;
+                if (summaryPhone) summaryPhone.textContent = submission.phone;
+                if (waLink) waLink.href = whatsappUrl;
+            } else {
+                if (form) form.hidden = false;
+                if (successPanel) successPanel.hidden = true;
+            }
+        });
+
+        document.querySelectorAll('[data-telegram-gate]').forEach(gate => {
+            const lockedEl = gate.querySelector('[data-gate-locked]');
+            const unlockedEl = gate.querySelector('[data-gate-unlocked]');
+            if (lockedEl) lockedEl.hidden = isUnlocked;
+            if (unlockedEl) unlockedEl.hidden = !isUnlocked;
+        });
+    };
+
+    const initJoinWidgets = () => {
+        document.querySelectorAll('[data-join-widget]').forEach(widget => {
+            const form = widget.querySelector('.telegram-join-form');
+            const emailInput = widget.querySelector('input[name="exnessEmail"]');
+            const phoneInput = widget.querySelector('input[name="activePhone"]');
+            const emailError = widget.querySelector('[data-error-for="email"]');
+            const phoneError = widget.querySelector('[data-error-for="phone"]');
+            const editBtn = widget.querySelector('.edit-submission-btn');
+
+            const clearFieldError = (input, errorEl) => {
+                if (input) {
+                    input.classList.remove('is-invalid');
+                    input.removeAttribute('aria-invalid');
+                }
+                if (errorEl) errorEl.textContent = '';
+            };
+
+            if (emailInput) {
+                emailInput.addEventListener('input', () => clearFieldError(emailInput, emailError));
+            }
+            if (phoneInput) {
+                phoneInput.addEventListener('input', () => clearFieldError(phoneInput, phoneError));
+            }
+
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const t = dataStore.translations[currentLang] || dataStore.translations.bn;
+                    const result = validateJoinInputs(emailInput ? emailInput.value : '', phoneInput ? phoneInput.value : '');
+
+                    clearFieldError(emailInput, emailError);
+                    clearFieldError(phoneInput, phoneError);
+
+                    if (!result.valid) {
+                        if (result.errors.email && emailInput && emailError) {
+                            emailInput.classList.add('is-invalid');
+                            emailInput.setAttribute('aria-invalid', 'true');
+                            emailError.textContent = result.errors.email === 'required' ? t.join_err_email_required : t.join_err_email_invalid;
+                        }
+                        if (result.errors.phone && phoneInput && phoneError) {
+                            phoneInput.classList.add('is-invalid');
+                            phoneInput.setAttribute('aria-invalid', 'true');
+                            phoneError.textContent = result.errors.phone === 'required' ? t.join_err_phone_required : t.join_err_phone_invalid;
+                        }
+                        const firstInvalid = result.errors.email ? emailInput : phoneInput;
+                        if (firstInvalid) firstInvalid.focus();
+                        return;
+                    }
+
+                    const submission = {
+                        email: result.normalized.email,
+                        phone: result.normalized.phone
+                    };
+                    localStorage.setItem(JOIN_STORAGE_KEY, JSON.stringify(submission));
+                    syncJoinWidgets(submission);
+
+                    const whatsappUrl = buildWhatsAppUrl(submission.email, submission.phone);
+                    const waTrigger = document.createElement('a');
+                    waTrigger.href = whatsappUrl;
+                    waTrigger.target = '_blank';
+                    waTrigger.rel = 'noopener noreferrer';
+                    waTrigger.style.display = 'none';
+                    document.body.appendChild(waTrigger);
+                    waTrigger.click();
+                    document.body.removeChild(waTrigger);
+                });
+            }
+
+            if (editBtn) {
+                editBtn.addEventListener('click', () => {
+                    const existing = getStoredSubmission();
+                    if (existing) {
+                        if (emailInput) emailInput.value = existing.email;
+                        if (phoneInput) phoneInput.value = existing.phone;
+                    }
+                    syncJoinWidgets(null);
+                    if (emailInput) emailInput.focus();
+                });
+            }
+        });
+
+        if (dom.resourcesList) {
+            dom.resourcesList.addEventListener('click', (e) => {
+                const tgLink = e.target.closest('a[data-requires-join="true"]');
+                if (!tgLink) return;
+                if (!getStoredSubmission()) {
+                    e.preventDefault();
+                    const joinCard = document.getElementById('telegram-join-card');
+                    if (joinCard) {
+                        joinCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        joinCard.classList.remove('highlight-pulse');
+                        void joinCard.offsetWidth;
+                        joinCard.classList.add('highlight-pulse');
+                        const emailInput = joinCard.querySelector('input[name="exnessEmail"]');
+                        if (emailInput) emailInput.focus();
+                    }
+                }
+            });
+        }
+
+        syncJoinWidgets(getStoredSubmission());
+    };
+
     // --- INITIALIZATION ---
     const preferredTheme = localStorage.getItem('theme') || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     setTheme(preferredTheme);
     setLanguage(currentLang);
+    initJoinWidgets();
     
     if (dom.welcomeModal && !sessionStorage.getItem('welcomeShown')) {
         setTimeout(() => {

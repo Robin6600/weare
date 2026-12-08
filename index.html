@@ -142,8 +142,66 @@
                     <h2 data-key="resources_title">সহায়ক রিসোর্সসমূহ</h2>
                     <p class="animate-on-scroll" data-key="resources_subtitle"></p>
                 </div>
-                <div class="resources-list">
-                     </div>
+                <div class="resources-layout">
+                    <div class="resources-list">
+                    </div>
+                    <div class="join-form-card animate-on-scroll" id="telegram-join-card" data-join-widget>
+                        <div class="join-card-header">
+                            <div class="join-card-icon"><i class="fab fa-telegram"></i></div>
+                            <div>
+                                <h3 data-key="join_form_title">টেলিগ্রাম চ্যানেলে যুক্ত হোন</h3>
+                                <p data-key="join_form_subtitle">সঠিক তথ্য সাবমিট করার পরই আমাদের টেলিগ্রাম গ্রুপ/চ্যানেলে যুক্ত হতে পারবেন।</p>
+                            </div>
+                        </div>
+
+                        <ol class="join-rules-list">
+                            <li data-key="join_rule_1">যেই ইমেইল অ্যাকাউন্ট দিয়ে Exness অ্যাকাউন্ট খোলা হয়েছে সেই ইমেইলটি দিন।</li>
+                            <li data-key="join_rule_2">যে ফোন নাম্বারটি সবসময় অন (সক্রিয়) থাকে সেই নাম্বারটি দিন।</li>
+                        </ol>
+
+                        <form class="telegram-join-form" novalidate>
+                            <div class="form-group">
+                                <label for="homeExnessEmail" data-key="join_email_label">এক্সনেস ইমেইল অ্যাড্রেস</label>
+                                <input type="email" id="homeExnessEmail" name="exnessEmail" class="form-input" autocomplete="email" data-placeholder-key="join_email_placeholder" placeholder="আপনার Exness ইমেইল লিখুন (যেমন: name@gmail.com)" required>
+                                <span class="field-error" data-error-for="email" role="alert"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="homeActivePhone" data-key="join_phone_label">সক্রিয় ফোন নাম্বার</label>
+                                <input type="tel" id="homeActivePhone" name="activePhone" class="form-input" autocomplete="tel" data-placeholder-key="join_phone_placeholder" placeholder="সবসময় অন থাকে এমন নাম্বার দিন (যেমন: 01XXXXXXXXX)" required>
+                                <span class="field-error" data-error-for="phone" role="alert"></span>
+                            </div>
+
+                            <button type="submit" class="cta-button join-submit-btn">
+                                <i class="fab fa-whatsapp"></i>
+                                <span data-key="join_form_submit_btn">সাবমিট করুন ও টেলিগ্রামে যুক্ত হোন</span>
+                            </button>
+                            <p class="form-helper-note" data-key="join_whatsapp_note">সাবমিট করলে আপনার ইমেইল ও ফোন নাম্বার WhatsApp মেসেজে অটোমেটিক চলে যাবে এবং টেলিগ্রাম লিংক আনলক হবে।</p>
+                        </form>
+
+                        <div class="join-success-panel" hidden>
+                            <div class="join-success-badge">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-key="join_success_title">তথ্য সাবমিট হয়েছে! টেলিগ্রাম চ্যানেল আনলক করা হয়েছে</span>
+                            </div>
+                            <div class="submitted-summary">
+                                <div><strong data-key="join_summary_email">Exness ইমেইল:</strong> <span data-summary-email></span></div>
+                                <div><strong data-key="join_summary_phone">ফোন নাম্বার:</strong> <span data-summary-phone></span></div>
+                            </div>
+                            <div class="join-success-actions">
+                                <a href="https://t.me/+aJrNf_Z54EE2ODll" target="_blank" rel="noopener noreferrer" class="cta-button telegram-unlock-btn">
+                                    <i class="fab fa-telegram"></i>
+                                    <span data-key="join_telegram_now_btn">টেলিগ্রাম চ্যানেলে যুক্ত হোন</span>
+                                </a>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="whatsapp-resend-btn" data-whatsapp-link>
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span data-key="whatsapp_resend_btn">WhatsApp-এ মেসেজ পাঠান</span>
+                                </a>
+                            </div>
+                            <button type="button" class="edit-submission-btn" data-key="join_edit_btn">তথ্য পরিবর্তন করুন</button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
