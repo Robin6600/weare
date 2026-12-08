@@ -2,7 +2,10 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
+import {fileURLToPath} from 'url';
 import {defineConfig} from 'vite';
+
+const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig(() => {
   return {
@@ -18,18 +21,18 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(__dirname, 'dist');
+          const distDir = path.resolve(rootDir, 'dist');
           if (!fs.existsSync(distDir)) {
             return;
           }
           for (const filename of ['script.js', 'sitemap.xml', 'sitemap.txt']) {
-            const srcFile = path.resolve(__dirname, filename);
+            const srcFile = path.resolve(rootDir, filename);
             const destFile = path.resolve(distDir, filename);
             if (fs.existsSync(srcFile)) {
               fs.copyFileSync(srcFile, destFile);
             }
           }
-          const srcAssets = path.resolve(__dirname, 'src/assets');
+          const srcAssets = path.resolve(rootDir, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
@@ -40,15 +43,15 @@ export default defineConfig(() => {
     build: {
       rollupOptions: {
         input: {
-          main: path.resolve(__dirname, 'index.html'),
-          'partner-change': path.resolve(__dirname, 'partner-change.html'),
-          'premium-service': path.resolve(__dirname, 'premium-service.html'),
+          main: path.resolve(rootDir, 'index.html'),
+          'partner-change': path.resolve(rootDir, 'partner-change.html'),
+          'premium-service': path.resolve(rootDir, 'premium-service.html'),
         },
       },
     },
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': rootDir,
       },
     },
     server: {
